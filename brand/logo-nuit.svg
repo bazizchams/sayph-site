@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <defs>
+    <linearGradient id="lame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="0.6" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#ff6a1f"/>
+    </linearGradient>
+    <style>
+      @font-face { font-family: "Syne"; font-weight: 700; src: url("../fonts/syne-bold.woff2") format("woff2"); }
+      @font-face { font-family: "Manrope"; font-weight: 200 800; src: url("../fonts/manrope.woff2") format("woff2"); }
+    </style>
+  </defs>
+  <rect width="900" height="300" fill="#0c0a09"/>
+  <g transform="translate(40 20) scale(0.86)">
+    <path fill="url(#lame)" d="M100 0 C 103 105, 118 172, 168 190 C 124 199, 106 214, 100 246 C 94 214, 76 199, 32 190 C 82 172, 97 105, 100 0 Z"/>
+    <circle cx="100" cy="278" r="11" fill="#ff4d1f"/>
+  </g>
+  <text x="250" y="170" fill="#fbf4ea" font-family="Syne, sans-serif" font-weight="700" font-size="112" letter-spacing="22">SAYPH</text>
+  <text x="254" y="222" fill="#ff8a1f" font-family="Manrope, sans-serif" font-weight="600" font-size="22" letter-spacing="5">AGENTS IA  ·  LOGICIELS  ·  SITES WEB</text>
+</svg>
