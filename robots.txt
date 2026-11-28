@@ -1,0 +1,7 @@
+# Le site vit dans un sous-dossier (bazizchams.github.io/sayph-site/) : les robots ne lisent que
+# le robots.txt de la racine du domaine. Ce fichier sert de repère ; le sitemap se déclare dans
+# Google Search Console (propriété « préfixe d'URL » https://bazizchams.github.io/sayph-site/).
+# merci et 404 portent déjà « noindex » : aucune règle Disallow, pour que ce noindex reste lisible.
+User-agent: *
+Allow: /
+Sitemap: https://bazizchams.github.io/sayph-site/sitemap.xml
